@@ -21,6 +21,7 @@ const Navbar = () => {
     const menuItems = [
         { label: 'Accueil', href: '/' },
         { label: 'À propos', href: '/about' },
+        { label: 'Drone', href: '/drone' },
         { label: 'Projets', href: '/projects' },
         { label: 'Contact', href: '/contact' }
     ]
