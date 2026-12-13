@@ -11,14 +11,3 @@ export interface Project {
   images: string[];
   link: string;
 }
-
-export interface Comp {
-  name: string;
-  number: string; 
-  description: string;
-  details: string[];
-  projects: string[];
-  order: number;
-  color: string;
-}
-
